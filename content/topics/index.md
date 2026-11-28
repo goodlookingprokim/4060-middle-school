@@ -16,6 +16,10 @@ cssclasses:
 ## 읽기 경로
 
 <div class="reading-path">
+  <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-11-28-orca-bots-60min-practice" class="internal">
+    <strong>2026년 11월 28일(토) Orca Bots로 60분 만에 AI 역할 나누기</strong>
+    <span>Orca를 작업대, Codex를 작업자, 봇을 역할 카드로 놓고 가상 회의 메모를 요약·공지·점검 결과로 바꾸는 60분 실습 흐름과 안전한 운영 원칙을 정리했습니다.</span>
+  </a>
   <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-11-20-fm-macos-local-ai-story" class="internal">
     <strong>2026년 11월 20일(금) 내 맥 속에 숨어 있던 AI 친구, fm 이야기</strong>
     <span>macOS 27에 들어온 fm 명령어를 민지와 삼촌의 이야기로 쉽게 풀어 보고, 첫 확인부터 요약·정리·로컬 서버 활용까지 차근차근 살펴봅니다.</span>

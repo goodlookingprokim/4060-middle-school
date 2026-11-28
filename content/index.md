@@ -72,6 +72,7 @@ title: 4060미들스쿨
 ## 지금 먼저 보면 좋은 글
 
 <ul class="note-list">
+  <li><a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-11-28-orca-bots-60min-practice" class="internal">2026년 11월 28일(토) Orca Bots로 60분 만에 AI 역할 나누기</a></li>
   <li><a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-11-20-fm-macos-local-ai-story" class="internal">2026년 11월 20일(금) 내 맥 속에 숨어 있던 AI 친구, fm 이야기</a></li>
   <li><a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-11-14-ai-agent-practical-guide" class="internal">2026년 11월 14일(토) 내 책상 위의 AI 드림팀: 최신 AI 에이전트 실전 강의</a></li>
   <li><a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-10-22-omarchy-old-laptop-practical-manual" class="internal">2026년 10월 22일(목) 오래된 노트북을 다시 쓰는 Omarchy 실전 매뉴얼</a></li>
