@@ -16,9 +16,9 @@ cssclasses:
 ## 읽기 경로
 
 <div class="reading-path">
-  <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-11-28-orca-bots-60min-practice" class="internal">
-    <strong>2026년 11월 28일(토) Orca Bots로 60분 만에 AI 역할 나누기</strong>
-    <span>Orca를 작업대, Codex를 작업자, 봇을 역할 카드로 놓고 가상 회의 메모를 요약·공지·점검 결과로 바꾸는 60분 실습 흐름과 안전한 운영 원칙을 정리했습니다.</span>
+  <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-12-muse-orca-beginner-guide" class="internal">
+    <strong>2026년 12월 12일(토) 뮤즈 + Muse Code + Orca 초보자 가이드</strong>
+    <span>Mac 터미널부터 Muse Code 설치, Orca 워크스페이스, 첫 로그인, 안전한 권한 설정, 수업용 퀴즈와 버그 수정까지 초보자 눈높이로 차근차근 설명합니다.</span>
   </a>
   <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-11-20-fm-macos-local-ai-story" class="internal">
     <strong>2026년 11월 20일(금) 내 맥 속에 숨어 있던 AI 친구, fm 이야기</strong>
