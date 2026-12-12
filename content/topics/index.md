@@ -16,6 +16,10 @@ cssclasses:
 ## 읽기 경로
 
 <div class="reading-path">
+  <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-12-orca-stream-deck-mini-guide" class="internal">
+    <strong>2026년 12월 12일(토) Orca와 Stream Deck Mini를 처음 연결하는 법</strong>
+    <span>실물 Mini 없이 두 앱의 연결을 확인하는 법부터, Attention 숫자와 첫 작업 창 지정까지 처음 따라 하는 분의 눈높이로 설명합니다.</span>
+  </a>
   <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-12-muse-orca-beginner-guide" class="internal">
     <strong>2026년 12월 12일(토) 뮤즈 + Muse Code + Orca 초보자 가이드</strong>
     <span>Mac 터미널부터 Muse Code 설치, Orca 워크스페이스, 첫 로그인, 안전한 권한 설정, 수업용 퀴즈와 버그 수정까지 초보자 눈높이로 차근차근 설명합니다.</span>

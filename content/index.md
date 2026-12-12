@@ -72,6 +72,7 @@ title: 4060미들스쿨
 ## 지금 먼저 보면 좋은 글
 
 <ul class="note-list">
+<li><a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-12-orca-stream-deck-mini-guide" class="internal">2026년 12월 12일(토) Orca와 Stream Deck Mini를 처음 연결하는 법</a></li>
 <li><a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-12-muse-orca-beginner-guide" class="internal">2026년 12월 12일(토) 뮤즈 + Muse Code + Orca 초보자 가이드</a></li>
 <li><a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-11-20-fm-macos-local-ai-story" class="internal">2026년 11월 20일(금) 내 맥 속에 숨어 있던 AI 친구, fm 이야기</a></li>
 <li><a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-11-14-ai-agent-practical-guide" class="internal">2026년 11월 14일(토) 내 책상 위의 AI 드림팀: 최신 AI 에이전트 실전 강의</a></li>
