@@ -16,6 +16,10 @@ cssclasses:
 ## 읽기 경로
 
 <div class="reading-path">
+  <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-15-imac-catalina-sequoia-guide" class="internal">
+    <strong>2026년 12월 15일(화) 2012년형 iMac, Catalina에서 Sequoia까지</strong>
+    <span>공식 지원 확인부터 백업·USB·부팅·설치 후 점검까지, 구형 Intel Mac 업그레이드의 판단 순서를 쉽게 정리했습니다.</span>
+  </a>
   <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-12-orca-stream-deck-mini-guide" class="internal">
     <strong>2026년 12월 12일(토) Orca와 Stream Deck Mini를 처음 연결하는 법</strong>
     <span>실물 Mini 없이 두 앱의 연결을 확인하는 법부터, Attention 숫자와 첫 작업 창 지정까지 처음 따라 하는 분의 눈높이로 설명합니다.</span>
