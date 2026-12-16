@@ -16,6 +16,10 @@ cssclasses:
 ## 읽기 경로
 
 <div class="reading-path">
+  <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-16-orca-home-hq-guide" class="internal">
+    <strong>2026년 12월 16일(수) 오래된 iMac으로 만드는 우리 집 AI 업무팀</strong>
+    <span>남는 iMac을 집의 AI 작업 서버로 쓰는 과정을, 원격 접속·예약 점검·전문가 봇 협업까지 개인정보 없이 쉽게 정리했습니다.</span>
+  </a>
   <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-15-imac-catalina-sequoia-guide" class="internal">
     <strong>2026년 12월 15일(화) 2012년형 iMac, Catalina에서 Sequoia까지</strong>
     <span>공식 지원 확인부터 백업·USB·부팅·설치 후 점검까지, 구형 Intel Mac 업그레이드의 판단 순서를 쉽게 정리했습니다.</span>
