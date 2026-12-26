@@ -16,6 +16,10 @@ cssclasses:
 ## 읽기 경로
 
 <div class="reading-path">
+  <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-26-4060-ai-seminar-integrated-guide" class="internal">
+    <strong>2026년 12월 26일(토) 4060 미들스쿨 세미나 통합 강의 교안</strong>
+    <span>오래된 iMac의 재활용부터 AI 협업, Blender MCP, 화면 조작 AI까지 4060 회원님 눈높이로 정리한 통합 세미나 교안입니다.</span>
+  </a>
   <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-16-orca-home-hq-guide" class="internal">
     <strong>2026년 12월 16일(수) 오래된 iMac으로 만드는 우리 집 AI 업무팀</strong>
     <span>남는 iMac을 집의 AI 작업 서버로 쓰는 과정을, 원격 접속·예약 점검·전문가 봇 협업까지 개인정보 없이 쉽게 정리했습니다.</span>

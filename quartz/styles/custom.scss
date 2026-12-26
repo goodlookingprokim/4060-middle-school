@@ -1156,3 +1156,19 @@ a.hub-card:hover {
     display: none;
   }
 }
+
+/* Long seminar tables remain readable with horizontal scrolling. */
+article.seminar-guide .table-container {
+  overflow-x: auto;
+}
+
+article.seminar-guide .table-container > table {
+  min-width: 720px;
+  table-layout: auto;
+}
+
+@media all and (max-width: 600px) {
+  article.seminar-guide .table-container > table {
+    min-width: 660px;
+  }
+}
