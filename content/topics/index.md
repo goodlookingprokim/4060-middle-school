@@ -16,6 +16,10 @@ cssclasses:
 ## 읽기 경로
 
 <div class="reading-path">
+  <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2027-01-02-muse-glimmer-local-test-manual" class="internal">
+    <strong>2027년 1월 2일(토) Muse Glimmer 1.5 로컬 테스트 매뉴얼</strong>
+    <span>Meta의 Muse Glimmer 1.5를 Windows와 Mac에서 Ollama로 실행하고, 설치·명령어·활용 예시·공통 테스트까지 한 흐름으로 따라가는 로컬 AI 실험 매뉴얼입니다.</span>
+  </a>
   <a href="https://goodlookingprokim.github.io/4060-middle-school/topics/2026-12-26-4060-ai-seminar-integrated-guide" class="internal">
     <strong>2026년 12월 26일(토) 4060 미들스쿨 세미나 통합 강의 교안</strong>
     <span>오래된 iMac의 재활용부터 AI 협업, Blender MCP, 화면 조작 AI까지 4060 회원님 눈높이로 정리한 통합 세미나 교안입니다.</span>
